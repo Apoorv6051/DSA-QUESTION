@@ -45,3 +45,4 @@
 | 13 | [0 - 1 Knapsack Problem](./GeeksForGeeks/Medium/0%20-%201%20Knapsack%20Problem) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1) | Medium | 25 Nov 2026 | 11:50 am |
 | 14 | [Add Two Numbers](./LeetCode/Medium/Add%20Two%20Numbers) | [LeetCode](https://leetcode.com/problems/add-two-numbers/) | Medium | 25 Nov 2026 | 02:17 pm |
 | 15 | [Merge Two Sorted Lists](./LeetCode/Easy/Merge%20Two%20Sorted%20Lists) | [LeetCode](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | 02 Dec 2026 | 11:21 pm |
+| 16 | [All Subsequences of String](./GeeksForGeeks/Medium/All%20Subsequences%20of%20String) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/power-set4302/1) | Medium | 13 Dec 2026 | 02:46 pm |
